@@ -1,5 +1,13 @@
 # SpiritMirror: Facial-Geometry Feature Engineering & Gradient-Boosted Classifiers
 
+## Demo: iOS app (TestFlight beta), full walkthrough
+
+
+
+https://github.com/user-attachments/assets/cd314822-1b3f-415b-9d0e-d5bf761f5325
+
+
+
 An end-to-end machine-learning project:
 1. Take a face image.
 2. Extract landmark-based geometric features.
